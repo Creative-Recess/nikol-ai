@@ -25,5 +25,10 @@ athlete/
 **/uploads/*.fit
 **/uploads/*.FIT
 
-# Local environment
+# Local environment and secrets (wrangler dev vars, env files)
 .env
+.env*
+.dev.vars
+.dev.vars*
+!.env.example
+!.dev.vars.example
